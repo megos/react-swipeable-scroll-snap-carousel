@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/cypress.yml':
         - 'actions/checkout@v7.0.1'
-        - 'cypress-io/github-action@v7.4.11'
+        - 'cypress-io/github-action@v7.4.12'
     '.github/workflows/deploy-page.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/configure-pages@v6.0.0'
@@ -48,8 +48,8 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
-    'cypress-io/github-action@v7.4.11':
-        ref: 'v7.4.11'
-        commit: 'sha1-0e7f4b3b230a150d0d6fc4ab044a593e2c497601'
+    'cypress-io/github-action@v7.4.12':
+        ref: 'v7.4.12'
+        commit: 'sha1-ff1bfba8c015f37c569bbd298653c288a1914cb6'
         owner_id: 8908513
         repo_id: 219649445
